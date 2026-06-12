@@ -1,0 +1,13 @@
+# Loại bỏ bộ nhớ đệm ẩn của Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Loại bỏ các tệp tin cấu hình riêng của hệ điều hành Windows / Mac
+Thumbs.db
+.DS_Store
+
+# Loại bỏ môi trường ảo nếu bạn có dùng
+venv/
+.venv/

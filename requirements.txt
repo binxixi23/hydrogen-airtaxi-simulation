@@ -1,0 +1,5 @@
+# Thư viện tính toán số học nâng cao phục vụ mô phỏng dữ liệu
+numpy==1.26.4
+
+# Thư viện xử lý và vẽ biểu đồ trực quan hóa dữ liệu
+matplotlib==3.8.3
